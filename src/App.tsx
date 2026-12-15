@@ -1,27 +1,33 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { AuthProvider } from './lib/auth'
-import Navbar from './components/Navbar'
-import Placeholder from './pages/Placeholder'
-import Login from './pages/Login'
+import Layout from './components/Layout'
+import AuthForm from './components/AuthForm'
+import Home from './pages/Home'
+import CategoryPage from './pages/CategoryPage'
+import TitleDetail from './pages/TitleDetail'
+import Search from './pages/Search'
 import User from './pages/User'
+import NotFound from './pages/NotFound'
 import './App.css'
 
 export default function App() {
   return (
     <AuthProvider>
       <BrowserRouter>
-        <Navbar />
-        <main className="page">
+        <Layout>
           <Routes>
-            <Route path="/" element={<Placeholder title="Home" />} />
-            <Route path="/movies" element={<Placeholder title="Movies" />} />
-            <Route path="/anime" element={<Placeholder title="Anime" />} />
-            <Route path="/web-series" element={<Placeholder title="Web Series" />} />
-            <Route path="/login" element={<Login />} />
+            <Route path="/" element={<Home />} />
+            <Route path="/movies" element={<CategoryPage kind="movie" />} />
+            <Route path="/anime" element={<CategoryPage kind="anime" />} />
+            <Route path="/web-series" element={<CategoryPage kind="web_series" />} />
+            <Route path="/title/:id" element={<TitleDetail />} />
+            <Route path="/search" element={<Search />} />
+            <Route path="/login" element={<AuthForm key="login" mode="login" />} />
+            <Route path="/register" element={<AuthForm key="register" mode="register" />} />
             <Route path="/user" element={<User />} />
-            <Route path="*" element={<Placeholder title="Page not found" />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
-        </main>
+        </Layout>
       </BrowserRouter>
     </AuthProvider>
   )
