@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T07:22:35.731142+00:00",
+  "title": "Design System: FavScreen",
+  "extensions": {
+    "colorMeta": {
+      "shelf-navy": {
+        "role": "neutral",
+        "displayName": "Shelf Navy",
+        "canonical": "#13233a",
+        "tonalRamp": [
+          "oklch(15% 0.018 257)",
+          "oklch(26% 0.027 257)",
+          "oklch(38% 0.036 257)",
+          "oklch(49% 0.045 257)",
+          "oklch(61% 0.045 257)",
+          "oklch(72% 0.036 257)",
+          "oklch(84% 0.027 257)",
+          "oklch(95% 0.018 257)"
+        ]
+      },
+      "shelf-navy-deep": {
+        "role": "neutral",
+        "displayName": "Deep Navy",
+        "canonical": "#0c1828",
+        "tonalRamp": [
+          "oklch(15% 0.014 256)",
+          "oklch(26% 0.020 256)",
+          "oklch(38% 0.027 256)",
+          "oklch(49% 0.033 256)",
+          "oklch(61% 0.033 256)",
+          "oklch(72% 0.027 256)",
+          "oklch(84% 0.020 256)",
+          "oklch(95% 0.014 256)"
+        ]
+      },
+      "plank-navy": {
+        "role": "neutral",
+        "displayName": "Plank Navy",
+        "canonical": "#22364f",
+        "tonalRamp": [
+          "oklch(15% 0.020 255)",
+          "oklch(26% 0.029 255)",
+          "oklch(38% 0.038 255)",
+          "oklch(49% 0.047 255)",
+          "oklch(61% 0.047 255)",
+          "oklch(72% 0.038 255)",
+          "oklch(84% 0.029 255)",
+          "oklch(95% 0.020 255)"
+        ]
+      },
+      "chalk-text": {
+        "role": "neutral",
+        "displayName": "Chalk",
+        "canonical": "#eef1f5",
+        "tonalRamp": [
+          "oklch(15% 0.002 255)",
+          "oklch(26% 0.003 255)",
+          "oklch(38% 0.005 255)",
+          "oklch(49% 0.006 255)",
+          "oklch(61% 0.006 255)",
+          "oklch(72% 0.005 255)",
+          "oklch(84% 0.003 255)",
+          "oklch(95% 0.002 255)"
+        ]
+      },
+      "chalk-muted": {
+        "role": "neutral",
+        "displayName": "Chalk Muted",
+        "canonical": "#a9b6c8",
+        "tonalRamp": [
+          "oklch(15% 0.011 257)",
+          "oklch(26% 0.016 257)",
+          "oklch(38% 0.022 257)",
+          "oklch(49% 0.027 257)",
+          "oklch(61% 0.027 257)",
+          "oklch(72% 0.022 257)",
+          "oklch(84% 0.016 257)",
+          "oklch(95% 0.011 257)"
+        ]
+      },
+      "daylight-wall": {
+        "role": "neutral",
+        "displayName": "Daylight Wall",
+        "canonical": "#e6dcc6",
+        "tonalRamp": [
+          "oklch(15% 0.012 86)",
+          "oklch(26% 0.017 86)",
+          "oklch(38% 0.023 86)",
+          "oklch(49% 0.029 86)",
+          "oklch(61% 0.029 86)",
+          "oklch(72% 0.023 86)",
+          "oklch(84% 0.017 86)",
+          "oklch(95% 0.012 86)"
+        ]
+      },
+      "daylight-wall-deep": {
+        "role": "neutral",
+        "displayName": "Daylight Wall Deep",
+        "canonical": "#d6c9ad",
+        "tonalRamp": [
+          "oklch(15% 0.015 86)",
+          "oklch(26% 0.022 86)",
+          "oklch(38% 0.030 86)",
+          "oklch(49% 0.037 86)",
+          "oklch(61% 0.037 86)",
+          "oklch(72% 0.030 86)",
+          "oklch(84% 0.022 86)",
+          "oklch(95% 0.015 86)"
+        ]
+      },
+      "daylight-plank": {
+        "role": "neutral",
+        "displayName": "Daylight Plank",
+        "canonical": "#c7b48f",
+        "tonalRamp": [
+          "oklch(15% 0.021 84)",
+          "oklch(26% 0.030 84)",
+          "oklch(38% 0.040 84)",
+          "oklch(49% 0.050 84)",
+          "oklch(61% 0.050 84)",
+          "oklch(72% 0.040 84)",
+          "oklch(84% 0.030 84)",
+          "oklch(95% 0.021 84)"
+        ]
+      },
+      "daylight-text": {
+        "role": "neutral",
+        "displayName": "Daylight Ink",
+        "canonical": "#1b2433",
+        "tonalRamp": [
+          "oklch(15% 0.012 260)",
+          "oklch(26% 0.017 260)",
+          "oklch(38% 0.023 260)",
+          "oklch(49% 0.028 260)",
+          "oklch(61% 0.028 260)",
+          "oklch(72% 0.023 260)",
+          "oklch(84% 0.017 260)",
+          "oklch(95% 0.012 260)"
+        ]
+      },
+      "daylight-muted": {
+        "role": "neutral",
+        "displayName": "Daylight Muted",
+        "canonical": "#535b69",
+        "tonalRamp": [
+          "oklch(15% 0.009 262)",
+          "oklch(26% 0.014 262)",
+          "oklch(38% 0.018 262)",
+          "oklch(49% 0.023 262)",
+          "oklch(61% 0.023 262)",
+          "oklch(72% 0.018 262)",
+          "oklch(84% 0.014 262)",
+          "oklch(95% 0.009 262)"
+        ]
+      },
+      "label-stock": {
+        "role": "neutral",
+        "displayName": "Label Stock",
+        "canonical": "#ece4cf",
+        "tonalRamp": [
+          "oklch(15% 0.011 90)",
+          "oklch(26% 0.016 90)",
+          "oklch(38% 0.021 90)",
+          "oklch(49% 0.027 90)",
+          "oklch(61% 0.027 90)",
+          "oklch(72% 0.021 90)",
+          "oklch(84% 0.016 90)",
+          "oklch(95% 0.011 90)"
+        ]
+      },
+      "label-stock-alt": {
+        "role": "neutral",
+        "displayName": "Label Stock Alt",
+        "canonical": "#e2d8bf",
+        "tonalRamp": [
+          "oklch(15% 0.013 89)",
+          "oklch(26% 0.020 89)",
+          "oklch(38% 0.026 89)",
+          "oklch(49% 0.032 89)",
+          "oklch(61% 0.032 89)",
+          "oklch(72% 0.026 89)",
+          "oklch(84% 0.020 89)",
+          "oklch(95% 0.013 89)"
+        ]
+      },
+      "daylight-label-stock": {
+        "role": "neutral",
+        "displayName": "Daylight Label Stock",
+        "canonical": "#fbf7ec",
+        "tonalRamp": [
+          "oklch(15% 0.006 90)",
+          "oklch(26% 0.008 90)",
+          "oklch(38% 0.011 90)",
+          "oklch(49% 0.014 90)",
+          "oklch(61% 0.014 90)",
+          "oklch(72% 0.011 90)",
+          "oklch(84% 0.008 90)",
+          "oklch(95% 0.006 90)"
+        ]
+      },
+      "daylight-label-stock-alt": {
+        "role": "neutral",
+        "displayName": "Daylight Label Stock Alt",
+        "canonical": "#f1eadb",
+        "tonalRamp": [
+          "oklch(15% 0.008 86)",
+          "oklch(26% 0.012 86)",
+          "oklch(38% 0.016 86)",
+          "oklch(49% 0.019 86)",
+          "oklch(61% 0.019 86)",
+          "oklch(72% 0.016 86)",
+          "oklch(84% 0.012 86)",
+          "oklch(95% 0.008 86)"
+        ]
+      },
+      "label-ink": {
+        "role": "neutral",
+        "displayName": "Label Ink",
+        "canonical": "#1b2433",
+        "tonalRamp": [
+          "oklch(15% 0.012 260)",
+          "oklch(26% 0.017 260)",
+          "oklch(38% 0.023 260)",
+          "oklch(49% 0.028 260)",
+          "oklch(61% 0.028 260)",
+          "oklch(72% 0.023 260)",
+          "oklch(84% 0.017 260)",
+          "oklch(95% 0.012 260)"
+        ]
+      },
+      "label-muted": {
+        "role": "neutral",
+        "displayName": "Label Muted",
+        "canonical": "#565e6c",
+        "tonalRamp": [
+          "oklch(15% 0.009 262)",
+          "oklch(26% 0.014 262)",
+          "oklch(38% 0.018 262)",
+          "oklch(49% 0.023 262)",
+          "oklch(61% 0.023 262)",
+          "oklch(72% 0.018 262)",
+          "oklch(84% 0.014 262)",
+          "oklch(95% 0.009 262)"
+        ]
+      },
+      "sticker-white": {
+        "role": "neutral",
+        "displayName": "Sticker White",
+        "canonical": "#fffaf0",
+        "tonalRamp": [
+          "oklch(15% 0.005 85)",
+          "oklch(26% 0.008 85)",
+          "oklch(38% 0.010 85)",
+          "oklch(49% 0.013 85)",
+          "oklch(61% 0.013 85)",
+          "oklch(72% 0.010 85)",
+          "oklch(84% 0.008 85)",
+          "oklch(95% 0.005 85)"
+        ]
+      },
+      "stamp-indigo": {
+        "role": "tertiary",
+        "displayName": "Stamp Indigo",
+        "canonical": "#3d3a9e",
+        "tonalRamp": [
+          "oklch(15% 0.059 278)",
+          "oklch(26% 0.087 278)",
+          "oklch(38% 0.115 278)",
+          "oklch(49% 0.143 278)",
+          "oklch(61% 0.143 278)",
+          "oklch(72% 0.115 278)",
+          "oklch(84% 0.087 278)",
+          "oklch(95% 0.059 278)"
+        ]
+      },
+      "movie-red": {
+        "role": "primary",
+        "displayName": "Rental Red",
+        "canonical": "#d8342b",
+        "tonalRamp": [
+          "oklch(15% 0.076 28)",
+          "oklch(26% 0.112 28)",
+          "oklch(38% 0.148 28)",
+          "oklch(49% 0.184 28)",
+          "oklch(61% 0.184 28)",
+          "oklch(72% 0.148 28)",
+          "oklch(84% 0.112 28)",
+          "oklch(95% 0.076 28)"
+        ]
+      },
+      "anime-yellow": {
+        "role": "secondary",
+        "displayName": "Tape Yellow",
+        "canonical": "#f2c230",
+        "tonalRamp": [
+          "oklch(15% 0.060 89)",
+          "oklch(26% 0.088 89)",
+          "oklch(38% 0.116 89)",
+          "oklch(49% 0.144 89)",
+          "oklch(61% 0.144 89)",
+          "oklch(72% 0.116 89)",
+          "oklch(84% 0.088 89)",
+          "oklch(95% 0.060 89)"
+        ]
+      },
+      "web-green": {
+        "role": "secondary",
+        "displayName": "Shelf Green",
+        "canonical": "#247052",
+        "tonalRamp": [
+          "oklch(15% 0.034 163)",
+          "oklch(26% 0.049 163)",
+          "oklch(38% 0.065 163)",
+          "oklch(49% 0.081 163)",
+          "oklch(61% 0.081 163)",
+          "oklch(72% 0.065 163)",
+          "oklch(84% 0.049 163)",
+          "oklch(95% 0.034 163)"
+        ]
+      },
+      "danger-red": {
+        "role": "error",
+        "displayName": "Danger Red",
+        "canonical": "#b3261e",
+        "tonalRamp": [
+          "oklch(15% 0.067 29)",
+          "oklch(26% 0.099 29)",
+          "oklch(38% 0.131 29)",
+          "oklch(49% 0.162 29)",
+          "oklch(61% 0.162 29)",
+          "oklch(72% 0.131 29)",
+          "oklch(84% 0.099 29)",
+          "oklch(95% 0.067 29)"
+        ]
+      },
+      "pop-ink-night": {
+        "role": "neutral",
+        "displayName": "Pop Ink Night",
+        "canonical": "#0a1320",
+        "tonalRamp": [
+          "oklch(15% 0.011 258)",
+          "oklch(26% 0.017 258)",
+          "oklch(38% 0.022 258)",
+          "oklch(49% 0.027 258)",
+          "oklch(61% 0.027 258)",
+          "oklch(72% 0.022 258)",
+          "oklch(84% 0.017 258)",
+          "oklch(95% 0.011 258)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "hero": {
+        "displayName": "Hero",
+        "purpose": "The Home shopfront headline only, max 12ch."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The shopfront paragraph, muted, max 46ch."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Detail rental-card title and category page heads."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Counter rental-card title; section titles at 44px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Shelf-edge names, panel headings, favourites group labels."
+      },
+      "spine": {
+        "displayName": "Spine",
+        "purpose": "Vertical cassette spine titles; box labels at 18px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions and card copy, max 62ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, form labels, nav links, stamp-row terms."
+      },
+      "hand": {
+        "displayName": "Clerk's Hand",
+        "purpose": "Years, stamped values, counts and asides only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "pinned-card",
+        "value": "0 1px 0 rgba(255,255,255,.4) inset, 0 10px 24px -8px rgba(0,0,0,.45)",
+        "purpose": "Rental cards, panels, member cards."
+      },
+      {
+        "name": "tape-box",
+        "value": "0 14px 24px -10px rgba(0,0,0,.6)",
+        "purpose": "Cassette boxes on the counter and detail page."
+      },
+      {
+        "name": "spine",
+        "value": "inset -7px 0 9px -4px rgba(0,0,0,.25), inset 2px 0 0 rgba(255,255,255,.55), 0 1px 2px rgba(0,0,0,.4)",
+        "purpose": "Cassette spine at rest."
+      },
+      {
+        "name": "spine-pulled",
+        "value": "inset -7px 0 9px -4px rgba(0,0,0,.25), inset 2px 0 0 rgba(255,255,255,.55), 0 22px 22px -10px rgba(0,0,0,.6)",
+        "purpose": "The spine pulled onto the counter."
+      },
+      {
+        "name": "shelf-edge",
+        "value": "0 1px 0 rgba(255,255,255,.25) inset, 0 12px 16px -8px rgba(0,0,0,.55)",
+        "purpose": "Shelf lip under each row of spines."
+      },
+      {
+        "name": "nav-sign",
+        "value": "inset 0 1px 0 rgba(255,255,255,.6), inset 0 -3px 0 rgba(27,36,51,.08), 0 14px 28px -16px rgba(0,0,0,.7)",
+        "purpose": "Label-stock nav sign at rest."
+      },
+      {
+        "name": "nav-sign-scrolled",
+        "value": "inset 0 1px 0 rgba(255,255,255,.6), inset 0 -3px 0 rgba(27,36,51,.08), 0 18px 32px -14px rgba(0,0,0,.8)",
+        "purpose": "Nav sign once the page scrolls."
+      },
+      {
+        "name": "nav-indicator",
+        "value": "inset 0 1px 0 rgba(255,255,255,.25), 0 4px 10px -4px rgba(0,0,0,.5)",
+        "purpose": "Band-coloured active-link fill."
+      },
+      {
+        "name": "fan-box",
+        "value": "0 24px 32px -16px rgba(0,0,0,.7)",
+        "purpose": "Fanned tape boxes at rest."
+      },
+      {
+        "name": "fan-box-lifted",
+        "value": "0 34px 40px -18px rgba(0,0,0,.8)",
+        "purpose": "Hovered tape box in the fan."
+      },
+      {
+        "name": "ticker",
+        "value": "0 12px 20px -14px rgba(0,0,0,.6)",
+        "purpose": "New-on-the-shelf strip."
+      },
+      {
+        "name": "pop-drop",
+        "value": "4px 4px 0 var(--pop-ink) (5px large, 3px small; grows +3/+4px on hover, 0 on press)",
+        "purpose": "User-pinned exception: solid offset drop on pop add buttons only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-shop",
+        "value": "cubic-bezier(.2, .8, .2, 1)",
+        "purpose": "The house easing for every physical move: shelving, pulling, setting down, punching, nav indicator."
+      },
+      {
+        "name": "spine-pull",
+        "value": "transform .4s ease-shop",
+        "purpose": "Spine hover lift (-8px, -1.5deg) and pull (-28px)."
+      },
+      {
+        "name": "shelve-in",
+        "value": ".6s ease-shop, delay shelf*120ms + index*35ms + 150ms, from translateY(36px)",
+        "purpose": "Spines rise onto their shelves in a stagger."
+      },
+      {
+        "name": "set-down",
+        "value": ".55s ease-shop, from translateY(-40px) rotate(-6deg)",
+        "purpose": "Tape box set down on the counter."
+      },
+      {
+        "name": "card-in",
+        "value": ".45s .08s ease-shop, from translateX(14px)",
+        "purpose": "Rental card swaps in beside the box."
+      },
+      {
+        "name": "punch",
+        "value": ".35s ease-shop, scale 1.35 at 40%",
+        "purpose": "Heart pop when a favourite is punched."
+      },
+      {
+        "name": "box-in",
+        "value": ".5s ease-shop, delay index*40ms, from translateY(16px) scale(.98)",
+        "purpose": "Box rack entrance."
+      },
+      {
+        "name": "ease-overshoot",
+        "value": "cubic-bezier(.3, 1.3, .5, 1)",
+        "purpose": "Nav indicator slide only (.45s)."
+      },
+      {
+        "name": "sign-in",
+        "value": ".6s ease-shop, from translateY(-16px)",
+        "purpose": "Nav sign drops in on load."
+      },
+      {
+        "name": "rise",
+        "value": ".7s ease-shop, delays 0/.1/.18/.26s, from translateY(22px)",
+        "purpose": "Shopfront copy entrance."
+      },
+      {
+        "name": "deal",
+        "value": ".8s ease-shop, delay .35s + index*90ms, from translateY(80px) rotate(0)",
+        "purpose": "Tapes dealt into the shopfront fan."
+      },
+      {
+        "name": "fan-spread",
+        "value": "transform .5s ease-shop",
+        "purpose": "Fan spreads on hover (92px, 10deg); hovered box lifts -34px, scale 1.04."
+      },
+      {
+        "name": "ticker",
+        "value": "48s linear infinite, translateX(-50%)",
+        "purpose": "New-on-the-shelf marquee; pauses on hover and focus."
+      },
+      {
+        "name": "ease-spring",
+        "value": "cubic-bezier(.3, 1.6, .5, 1)",
+        "purpose": "Pop add button only: lift, drop growth, icon spin (.35 to .45s)."
+      },
+      {
+        "name": "pop-in",
+        "value": ".6s .4s ease-spring, scale .4 rotate(-12deg) to 1.12 rotate(3deg) to 1",
+        "purpose": "Pop add button entrance."
+      },
+      {
+        "name": "pop-ring",
+        "value": ".6s ease-out, scale 1 to 1.35, opacity .9 to 0",
+        "purpose": "Band-colour ring on pop hover."
+      },
+      {
+        "name": "pop-press",
+        "value": ".08s, translate by the drop, shadow to 0",
+        "purpose": "Pop button sinks into its shadow."
+      },
+      {
+        "name": "state",
+        "value": ".2s",
+        "purpose": "Colour and border transitions on buttons and links."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none; transition: none",
+        "purpose": "All motion off under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "shop-stack",
+        "value": "1100px"
+      },
+      {
+        "name": "nav-wrap",
+        "value": "860px"
+      },
+      {
+        "name": "phone",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Primary action on label stock; turns rental red on hover. Large size (14px 22px, 16px) for the shopfront.",
+      "html": "<div class=\"ds-stock\"><button class=\"ds-btn ds-btn-ink\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"3\" width=\"14\" height=\"18\" rx=\"1.5\"/><path d=\"M9 3v18\"/></svg> open the box</button><button class=\"ds-btn ds-btn-ink ds-btn-lg\">browse the wall</button></div>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:4px;border:1.5px solid transparent;font:600 14px/1.2 'Archivo',sans-serif;cursor:pointer;background:none;transition:background-color .2s,color .2s,border-color .2s,transform .15s}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #f2c230;outline-offset:3px}.ds-stock{background:#ece4cf;color:#1b2433;padding:16px;border-radius:4px;display:inline-flex;gap:10px;flex-wrap:wrap}.ds-btn-ink{background:#1b2433;color:#ece4cf}.ds-btn-ink:hover{background:#d8342b;color:#fff}.ds-btn-lg{padding:14px 22px;font-size:16px}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action; outlined in current ink, fills on hover.",
+      "html": "<div class=\"ds-stock\"><button class=\"ds-btn ds-btn-line\">log in to keep favourites</button></div>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:4px;border:1.5px solid transparent;font:600 14px/1.2 'Archivo',sans-serif;cursor:pointer;background:none;transition:background-color .2s,color .2s,border-color .2s,transform .15s}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #f2c230;outline-offset:3px}.ds-stock{background:#ece4cf;color:#1b2433;padding:16px;border-radius:4px;display:inline-flex;gap:10px;flex-wrap:wrap}.ds-btn-line{color:#1b2433;border-color:currentColor}.ds-btn-line:hover{background:#1b2433;color:#ece4cf;border-color:#1b2433}"
+    },
+    {
+      "name": "Punch Button",
+      "kind": "button",
+      "refersTo": "button-punch-on",
+      "description": "Favourite toggle: dashed outline when off, rental red fill with a pop when on.",
+      "html": "<div class=\"ds-stock\"><button class=\"ds-btn ds-btn-punch\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\"/></svg> punch it</button><button class=\"ds-btn ds-btn-punch on\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\"/></svg> punched</button></div>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:4px;border:1.5px solid transparent;font:600 14px/1.2 'Archivo',sans-serif;cursor:pointer;background:none;transition:background-color .2s,color .2s,border-color .2s,transform .15s}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #f2c230;outline-offset:3px}.ds-stock{background:#ece4cf;color:#1b2433;padding:16px;border-radius:4px;display:inline-flex;gap:10px;flex-wrap:wrap}.ds-btn-punch{color:#1b2433;border:1.5px dashed currentColor}.ds-btn-punch:hover{border-style:solid}.ds-btn-punch.on{background:#d8342b;border:1.5px solid #d8342b;color:#fff}"
+    },
+    {
+      "name": "Pop Add Button",
+      "kind": "button",
+      "refersTo": "button-pop",
+      "description": "User-pinned exception for add actions only: band-filled pill with a solid ink drop that springs, lifts and presses into its shadow.",
+      "html": "<div class=\"ds-wall\"><button class=\"ds-pop ds-pop-lg\" style=\"--band:#d8342b;--band-ink:#fff\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg> add a title</button><button class=\"ds-pop\" style=\"--band:#f2c230;--band-ink:#1b2433\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg> add anime</button><span class=\"ds-edge\"><button class=\"ds-pop ds-pop-sm\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg> add web series</button></span></div>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-wall{background:#13233a;padding:24px;display:flex;flex-wrap:wrap;gap:20px;align-items:center}.ds-edge{padding:10px 16px;background:#247052;border-radius:3px}.ds-pop{--pop-bg:var(--band,#f2c230);--pop-fg:var(--band-ink,#1b2433);--pop-ink:#0a1320;--pop-d:4px;position:relative;display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:2.5px solid var(--pop-ink);border-radius:999px;background:var(--pop-bg);color:var(--pop-fg);font:900 18px/1 'Big Shoulders Display',sans-serif;letter-spacing:.02em;cursor:pointer;box-shadow:var(--pop-d) var(--pop-d) 0 var(--pop-ink);transition:transform .35s cubic-bezier(.3,1.6,.5,1),box-shadow .35s cubic-bezier(.3,1.6,.5,1);animation:ds-pop-in .6s .2s cubic-bezier(.3,1.6,.5,1) both}.ds-pop svg{transition:transform .45s cubic-bezier(.3,1.6,.5,1)}.ds-pop:hover{transform:translate(-2px,-3px) rotate(-2deg);box-shadow:calc(var(--pop-d) + 3px) calc(var(--pop-d) + 4px) 0 var(--pop-ink)}.ds-pop:hover svg{transform:rotate(90deg) scale(1.15)}.ds-pop:active{transform:translate(var(--pop-d),var(--pop-d));box-shadow:0 0 0 var(--pop-ink);transition-duration:.08s}.ds-pop:focus-visible{outline:2px solid #f2c230;outline-offset:3px}.ds-pop::after{content:'';position:absolute;inset:-2.5px;border-radius:inherit;border:2.5px solid var(--pop-bg);opacity:0;pointer-events:none}.ds-pop:hover::after{animation:ds-ring .6s ease-out}.ds-pop-lg{padding:13px 24px;font-size:22px;--pop-d:5px}.ds-pop-sm{padding:6px 14px;font-size:16px;--pop-d:3px;border-width:2px}.ds-edge .ds-pop{--pop-bg:#ece4cf;--pop-fg:#1b2433}@keyframes ds-pop-in{0%{opacity:0;transform:scale(.4) rotate(-12deg)}60%{opacity:1;transform:scale(1.12) rotate(3deg)}100%{transform:none}}@keyframes ds-ring{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.35)}}@media (prefers-reduced-motion:reduce){.ds-pop,.ds-pop::after,.ds-pop svg{animation:none;transition:none}}"
+    },
+    {
+      "name": "Label-Stock Nav Sign",
+      "kind": "nav",
+      "refersTo": "nav-sign",
+      "description": "Floating pill sign in label stock: tinted link track, band-coloured sliding indicator, dashed search, outlined CTA, tilted theme toggle.",
+      "html": "<div class=\"ds-wall\"><header class=\"ds-nav\"><a class=\"ds-logo\" href=\"#\"><span>›</span>favscreen</a><nav class=\"ds-links\"><a href=\"#\">home</a><a class=\"on\" href=\"#\"><i></i>movies</a><a href=\"#\"><i style=\"background:#f2c230\"></i>anime</a><a href=\"#\"><i style=\"background:#247052\"></i>web series</a></nav><label class=\"ds-search\"><input placeholder=\"search titles\"></label><a class=\"ds-cta\" href=\"#\">register <span>↗</span></a><span class=\"ds-toggle\"><button aria-label=\"dark\">☾</button><button class=\"on\" aria-label=\"light\">☀</button></span></header></div>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-wall{background:#13233a;padding:16px}.ds-nav{display:flex;align-items:center;gap:14px;padding:7px 8px 7px 20px;border-radius:999px;background:#ece4cf;color:#1b2433;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -3px 0 rgba(27,36,51,.08),0 14px 28px -16px rgba(0,0,0,.7);animation:ds-sign .6s cubic-bezier(.2,.8,.2,1) both}@keyframes ds-sign{from{opacity:0;transform:translateY(-16px)}}.ds-logo{font:900 27px/1 'Big Shoulders Display',sans-serif;color:#1b2433;text-decoration:none}.ds-logo span{color:#d8342b;margin-right:3px}.ds-links{display:flex;gap:2px;padding:4px;margin:0 auto;border-radius:999px;background:rgba(27,36,51,.06)}.ds-links a{display:inline-flex;align-items:center;gap:7px;padding:7px 16px;border-radius:999px;color:#565e6c;text-decoration:none;font:600 15px 'Archivo',sans-serif;transition:color .3s}.ds-links a:hover{color:#1b2433}.ds-links a.on{background:#d8342b;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 10px -4px rgba(0,0,0,.5)}.ds-links i{width:4px;height:14px;border-radius:1px;background:#d8342b;transition:height .25s cubic-bezier(.2,.8,.2,1)}.ds-links a:hover i{height:18px}.ds-links a.on i{background:currentColor;opacity:.6}.ds-search{display:flex;padding:0 14px;border:1.5px dashed rgba(27,36,51,.3);border-radius:999px}.ds-search:focus-within{border-style:solid;border-color:#1b2433}.ds-search input{width:120px;border:none;background:none;padding:7px 0;color:#1b2433;font:400 14px 'Archivo',sans-serif;outline:none;transition:width .3s}.ds-search input:focus{width:180px}.ds-search input::placeholder{color:#565e6c}.ds-cta{display:inline-flex;gap:6px;padding:8px 16px;border:1.5px solid #1b2433;border-radius:999px;color:#1b2433;text-decoration:none;font:600 14px 'Archivo',sans-serif;transition:background-color .2s,color .2s}.ds-cta span{color:#d8342b;transition:transform .2s}.ds-cta:hover{background:#1b2433;color:#ece4cf}.ds-cta:hover span{transform:translate(2px,-2px)}.ds-toggle{display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(27,36,51,.07)}.ds-toggle button{width:32px;height:32px;border:none;border-radius:50%;background:transparent;color:#565e6c;cursor:pointer;transition:background-color .25s,color .25s,transform .3s}.ds-toggle button.on{background:#1b2433;color:#f2c230;transform:rotate(-20deg)}.ds-links a:focus-visible,.ds-cta:focus-visible,.ds-toggle button:focus-visible{outline:2px solid #f2c230;outline-offset:3px}"
+    },
+    {
+      "name": "Stock Stickers",
+      "kind": "chip",
+      "refersTo": "stock-sticker",
+      "description": "Band-coloured hand-stuck counts on the shopfront.",
+      "html": "<div class=\"ds-wall\"><ul class=\"ds-stock\"><li><a href=\"#\" style=\"background:#d8342b;color:#fff\"><strong>18</strong> movies</a></li><li><a href=\"#\" style=\"background:#f2c230;color:#1b2433\"><strong>6</strong> anime</a></li><li><a href=\"#\" style=\"background:#247052;color:#fff\"><strong>6</strong> web series</a></li></ul></div>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-wall{background:#13233a;padding:20px}.ds-stock{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}.ds-stock a{display:inline-flex;align-items:baseline;gap:6px;padding:5px 14px 6px;border-radius:999px;text-decoration:none;font:700 18px/1.2 'Kalam',cursive;transform:rotate(-2deg);transition:transform .25s cubic-bezier(.2,.8,.2,1)}.ds-stock li:nth-child(2) a{transform:rotate(1.5deg)}.ds-stock a strong{font:900 22px/1 'Big Shoulders Display',sans-serif}.ds-stock a:hover{transform:rotate(0) translateY(-3px)}.ds-stock a:focus-visible{outline:2px solid #f2c230;outline-offset:3px}"
+    },
+    {
+      "name": "Shopfront Fan",
+      "kind": "custom",
+      "refersTo": "fan-box",
+      "description": "Signature: up to five tape boxes fanned from a low pivot, dealt in, spreading on hover.",
+      "html": "<div class=\"ds-wall\"><div class=\"ds-fan\"><button class=\"ds-fb\" style=\"--n:-1;background:radial-gradient(circle at 70% 25%,#d8342b,#3a1210 75%)\"><i style=\"background:#d8342b\"></i></button><button class=\"ds-fb\" style=\"--n:0;background:radial-gradient(circle at 70% 25%,#f2c230,#4a3a0a 75%)\"><i style=\"background:#f2c230\"></i></button><button class=\"ds-fb\" style=\"--n:1;background:radial-gradient(circle at 70% 25%,#2f9a70,#0d2a1f 75%)\"><i style=\"background:#247052\"></i></button></div></div>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-wall{background:#13233a;padding:20px}.ds-fan{position:relative;height:300px}.ds-fb{position:absolute;left:50%;bottom:10px;width:130px;aspect-ratio:9/16;padding:0;border:none;border-radius:4px;cursor:pointer;transform-origin:50% 120%;transform:translateX(calc(-50% + var(--n) * 50px)) rotate(calc(var(--n) * 8deg));box-shadow:0 24px 32px -16px rgba(0,0,0,.7);transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}.ds-fb i{position:absolute;top:0;bottom:0;left:0;width:9px;border-radius:4px 0 0 4px}.ds-fan:hover .ds-fb{transform:translateX(calc(-50% + var(--n) * 70px)) rotate(calc(var(--n) * 10deg))}.ds-fan .ds-fb:hover{transform:translateX(calc(-50% + var(--n) * 70px)) rotate(calc(var(--n) * 4deg)) translateY(-34px) scale(1.04);z-index:5;box-shadow:0 34px 40px -18px rgba(0,0,0,.8)}.ds-fb:focus-visible{outline:2px solid #f2c230;outline-offset:3px}"
+    },
+    {
+      "name": "New-on-the-Shelf Ticker",
+      "kind": "custom",
+      "refersTo": "ticker",
+      "description": "Label-stock marquee of new titles with a label-ink Kalam tab; pauses on hover and focus.",
+      "html": "<div class=\"ds-wall\"><div class=\"ds-ticker\"><span class=\"ds-tab\">new on the shelf</span><div class=\"ds-track\"><ul><li style=\"--b:#d8342b\"><a href=\"#\">Vikram</a></li><li style=\"--b:#f2c230\"><a href=\"#\">Jujutsu Kaisen</a></li><li style=\"--b:#247052\"><a href=\"#\">Suzhal: The Vortex</a></li><li style=\"--b:#d8342b\"><a href=\"#\">Jailer</a></li><li style=\"--b:#d8342b\"><a href=\"#\">Vikram</a></li><li style=\"--b:#f2c230\"><a href=\"#\">Jujutsu Kaisen</a></li><li style=\"--b:#247052\"><a href=\"#\">Suzhal: The Vortex</a></li><li style=\"--b:#d8342b\"><a href=\"#\">Jailer</a></li></ul></div></div></div>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-wall{background:#13233a;padding:20px}.ds-ticker{display:flex;overflow:hidden;border-radius:4px;background:#ece4cf;color:#1b2433;box-shadow:0 12px 20px -14px rgba(0,0,0,.6)}.ds-tab{flex:none;display:grid;place-items:center;padding:0 16px;background:#1b2433;color:#ece4cf;font:700 16px 'Kalam',cursive}.ds-track{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}.ds-track ul{display:flex;gap:28px;width:max-content;margin:0;padding:10px 20px;list-style:none;animation:ds-tick 20s linear infinite}.ds-ticker:hover ul,.ds-ticker:focus-within ul{animation-play-state:paused}.ds-track li{display:inline-flex;align-items:center;gap:10px}.ds-track li::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--b)}.ds-track a{color:inherit;text-decoration:none;font:700 19px/1 'Big Shoulders Display',sans-serif}.ds-track a:hover{text-decoration:underline}@keyframes ds-tick{to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.ds-track ul{animation:none}}"
+    },
+    {
+      "name": "Label-Stock Input",
+      "kind": "input",
+      "refersTo": "input-label-stock",
+      "description": "Search field set on the wall as a strip of label stock.",
+      "html": "<div class=\"ds-wall\"><input class=\"ds-input\" placeholder=\"search the shelf\"></div>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-wall{background:#13233a;padding:20px}.ds-input{width:100%;max-width:380px;padding:11px 14px;border:1.5px solid transparent;border-radius:4px;background:#ece4cf;color:#1b2433;font:400 15px 'Archivo',sans-serif;caret-color:#d8342b;box-shadow:0 8px 16px -10px rgba(0,0,0,.5)}.ds-input::placeholder{color:#565e6c}.ds-input:focus{outline:none;border-color:#f2c230}"
+    },
+    {
+      "name": "Year Sticker and Kind Band",
+      "kind": "chip",
+      "refersTo": "year-sticker",
+      "description": "Handwritten year sticker and printed category band.",
+      "html": "<div class=\"ds-stock\"><span class=\"ds-band\">movies</span><span class=\"ds-sticker\">2022</span></div>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-stock{background:#ece4cf;color:#1b2433;padding:16px;border-radius:4px;display:inline-flex;gap:10px;flex-wrap:wrap;align-items:center}.ds-band{padding:3px 10px 4px;background:#d8342b;color:#fff;font:700 15px/1.1 'Big Shoulders Display',sans-serif;border-radius:2px}.ds-sticker{padding:2px 10px;background:#fffaf0;color:#1b2433;border:1px solid rgba(27,36,51,.2);border-radius:999px;font:700 17px/1.3 'Kalam',cursive;transform:rotate(-4deg);box-shadow:0 2px 3px rgba(0,0,0,.15)}"
+    },
+    {
+      "name": "Rental Card",
+      "kind": "card",
+      "refersTo": "rental-card",
+      "description": "Label-stock card for a title: sticker, headline, genre, copy and stamped rows.",
+      "html": "<article class=\"ds-card\"><span class=\"ds-sticker\">2022</span><h3>Vikram</h3><p class=\"g\">Action</p><p class=\"d\">A black-ops team hunts a group of masked killers.</p><dl><div><dt>shelf</dt><dd>movies</dd></div><div><dt>on the shelf since</dt><dd>Dec 15, 2026</dd></div></dl></article>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-card{position:relative;max-width:420px;padding:22px 24px 18px;background:#ece4cf;color:#1b2433;border-radius:4px;box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 10px 24px -8px rgba(0,0,0,.45)}.ds-card h3{margin:0;font:900 44px/.95 'Big Shoulders Display',sans-serif;letter-spacing:-.01em}.ds-card .g{margin:8px 0 0;font:400 18px/1.3 'Kalam',cursive;color:#565e6c}.ds-card .d{margin:14px 0 0;font:400 15px/1.6 'Archivo',sans-serif}.ds-sticker{position:absolute;top:18px;right:18px;padding:2px 10px;background:#fffaf0;border:1px solid rgba(27,36,51,.2);border-radius:999px;font:700 17px/1.3 'Kalam',cursive;transform:rotate(-4deg)}.ds-card dl{margin:22px 0 0;border-top:1.5px dashed rgba(27,36,51,.3)}.ds-card dl div{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:1.5px dashed rgba(27,36,51,.3)}.ds-card dt{font:400 13px 'Archivo',sans-serif;color:#565e6c}.ds-card dd{margin:0;font:700 18px 'Kalam',cursive;color:#3d3a9e;transform:rotate(-1.5deg)}"
+    },
+    {
+      "name": "Cassette Spine on Shelf Edge",
+      "kind": "custom",
+      "refersTo": "spine",
+      "description": "Signature: upright spines with band heads standing on a category shelf edge; hover lifts, pulled stands proud.",
+      "html": "<div class=\"ds-wall\"><ul class=\"ds-spines\"><li class=\"ds-spine pulled\"><b></b><s>22</s><em>Vikram</em></li><li class=\"ds-spine alt\"><b></b><s>23</s><em>Jailer</em></li><li class=\"ds-spine\"><b></b><s>23</s><em>Leo</em></li></ul><div class=\"ds-edge\"><strong>movies</strong><span>3</span></div></div>",
+      "css": ":host{--wall:#13233a;--label:#ece4cf;--label-2:#e2d8bf;--label-ink:#1b2433;--label-muted:#565e6c;--text:#eef1f5;--muted:#a9b6c8;--line:rgba(238,241,245,.12);--nav-bg:rgba(12,24,40,.9);--toggle-bg:rgba(238,241,245,.07);--toggle-on:#22364f;--sticker:#fffaf0;--stamp:#3d3a9e;--movie:#d8342b;--anime:#f2c230;--web:#247052;--danger:#b3261e;--band:#d8342b;--band-ink:#fff}.ds-wall{background:#13233a;padding:20px}.ds-spines{display:flex;align-items:flex-end;gap:3px;margin:0;padding:30px 14px 0;list-style:none}.ds-spine{position:relative;display:flex;flex-direction:column;align-items:center;width:52px;height:178px;border-radius:3px 3px 1px 1px;background:#ece4cf;color:#1b2433;cursor:pointer;box-shadow:inset -7px 0 9px -4px rgba(0,0,0,.25),inset 2px 0 0 rgba(255,255,255,.55),0 1px 2px rgba(0,0,0,.4);transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}.ds-spine.alt{background:#e2d8bf}.ds-spine:hover{transform:translateY(-8px) rotate(-1.5deg)}.ds-spine.pulled{transform:translateY(-28px);box-shadow:inset -7px 0 9px -4px rgba(0,0,0,.25),inset 2px 0 0 rgba(255,255,255,.55),0 22px 22px -10px rgba(0,0,0,.6)}.ds-spine b{position:absolute;inset:0 0 auto;height:40px;background:#d8342b;border-radius:3px 3px 0 0}.ds-spine s{position:absolute;top:6px;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#fffaf0;border:1px solid rgba(27,36,51,.2);font:700 13px/1 'Kalam',cursive;text-decoration:none;transform:rotate(-10deg)}.ds-spine em{margin-top:46px;font:normal 900 19px/1 'Big Shoulders Display',sans-serif;writing-mode:vertical-rl;transform:rotate(180deg)}.ds-edge{position:relative;display:flex;align-items:center;gap:8px;padding:10px 16px 11px;background:#d8342b;color:#fff;border-radius:3px;box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 12px 16px -8px rgba(0,0,0,.55)}.ds-edge strong{font:900 28px/1 'Big Shoulders Display',sans-serif}.ds-edge span{font:400 15px 'Kalam',cursive}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Video-Lending Library Wall",
+    "overview": "FavScreen is a rental shop seen from the counter, not a streaming grid. The catalogue stands on shelves as upright cassette spines on a painted wall; a visitor pulls one out, it lands on the counter as a tape box beside its rental card, and they punch the card to keep it as a favourite or open the full box. Every surface is either the wall, a shelf edge, or a piece of label stock pinned to it.\n\nThe world has two lighting states. At night the wall is a deep shelf navy and the label stock glows warm cream against it; by day the wall turns to a warm beige shop interior and the label stock goes paler. Category colour is the shop's filing system: movies red, anime yellow, web series green, rationed to bands, edges and tabs so you can read the wall from across the room. Type is shop signage (a tall condensed face set heavy) over plain working text, with handwritten notes for anything a clerk would scribble: years, dates, counts, asides.\n\nHome opens on a shopfront: a big signage headline with hand-stuck stock counts on the left and a fan of tape boxes dealt across the counter on the right, then a \"new on the shelf\" ticker strip, then the counter and the wall. The nav itself is a cream label-stock sign hung across the top in both themes.\n\nDensity is shop-floor generous on Home (the whole wall at once) and calmer on inner pages, which reuse the same pieces as box racks, rental cards and member cards.",
+    "keyCharacteristics": [
+      "Wall, shelf edge, label stock: three material layers, nothing else. The nav sign is label stock too.",
+      "Category colour is a filing band, never a fill for whole pages.",
+      "Condensed heavy signage, plain sans for working text, handwriting for clerk notes.",
+      "Physical motion: spines slide up and out, boxes are set down, punches pop.",
+      "Two themes from one token set, switched by `data-theme` on the root."
+    ],
+    "rules": [
+      {
+        "name": "The Filing Band Rule",
+        "body": "Category colour lives only on bands: the shelf edge, the spine head, the nav tab and active nav indicator, the stock stickers, the ticker dots, the plank under a box, the heading underline, the kind label. It is set per region with `data-kind` (`--band` / `--band-ink`) and never washes a page background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Label Stock Flip Rule",
+        "body": "Anything printed on label stock swaps ink and paper roles locally; never put chalk text on cream or label ink on the navy wall.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lowercase Signage Rule",
+        "body": "Nav links, shelf names, category heads and button labels are lowercase (\"movies\", \"open the box\", \"whole shelf\"). Titles of works keep their own casing.",
+        "section": "typography"
+      },
+      {
+        "name": "The Clerk's Hand Rule",
+        "body": "Kalam marks what a person would write by hand: years, dates, counts, asides. Never use it for headings, buttons or body copy.",
+        "section": "typography"
+      },
+      {
+        "name": "The Lit-From-Above Rule",
+        "body": "Every shadow falls down with a negative spread. No coloured glows, and no hard offset shadows except the one user-pinned exception below.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Pop Exception Rule",
+        "body": "The pop add button alone carries a solid offset drop (`4px 4px 0` ink; 5px large, 3px small). The user asked for it, and it is only for \"add\" actions. It is not a depth style for any other surface.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** set category colour by `data-kind` on the region and read it through `--band` / `--band-ink`.",
+      "**Do** put every content surface on label stock and flip the ink locally.",
+      "**Do** write UI labels in lowercase and keep Kalam for years, dates, counts and asides.",
+      "**Do** cast shadows downward with negative spread, as if lit from the ceiling.",
+      "**Do** use the one stroke icon set (24px grid, 1.8 stroke, round caps) for icons in buttons and nav.",
+      "**Do** keep both themes working from the same tokens; anything new must read on shelf navy and on daylight wall.",
+      "**Do** move physical objects with the shop easing (cubic-bezier(.2, .8, .2, 1)); keep the overshoot (cubic-bezier(.3, 1.3, .5, 1)) for the nav indicator and the spring (cubic-bezier(.3, 1.6, .5, 1)) for the pop add button.",
+      "**Do** honour reduced motion: all animation and transitions switch off under `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "**Don't** build a streaming poster grid or a full-bleed hero banner; posters appear as tape boxes (on the counter, in the fan, in racks) and titles live on shelves.",
+      "**Don't** fill page backgrounds or large areas with a category colour; it is a band.",
+      "**Don't** round cards, buttons or inputs past 4px; pills belong to the nav chrome and stickers.",
+      "**Don't** use hard offset shadows or coloured glows. The pop add button is the only exception, and only for add actions.",
+      "**Don't** use Kalam for headings, buttons or running text."
+    ]
+  }
+}

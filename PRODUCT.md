@@ -21,6 +21,7 @@ titles as **favourites**, and their favourites appear on their own **profile pag
 | Movies | `/movies` | List of all movies. Add, edit and delete buttons for logged-in users. |
 | Anime | `/anime` | Same as Movies, for anime. |
 | Web Series | `/web-series` | Same as Movies, for web series. |
+| Title details | `/title/:id` | Poster, year/genre/favourite stats, tags, full description, and Favourite / Edit / Delete buttons. |
 | Login | `/login` | Log in with email and password. |
 | Register | `/register` | Create an account with email and password. |
 | User profile | `/user` | The user's email, their favourites grouped by Movies / Anime / Web Series, and a Log out button. |
@@ -31,7 +32,7 @@ button that reads **Log in** when logged out and **User info** when logged in.
 ## Features
 
 ### 1. Accounts (Supabase Auth)
-- Register with email and password (minimum 6 characters).
+- Register with just an email and password. No email confirmation and no extra checks (Supabase still needs a password of at least 6 characters).
 - Log in and log out.
 - Your session stays active after you refresh the page.
 - Pages that need an account send logged-out visitors to `/login`.
@@ -98,15 +99,8 @@ create table favorites (
 
 ## Current status
 
-| Item | Status |
-|---|---|
-| Nav bar and page routes | Done |
-| Login, sign up and log out (on one page) | Done |
-| Separate Register page | To do |
-| Movies / Anime / Web Series pages | Placeholder only |
-| Catalogue CRUD | To do |
-| Favourites | To do |
-| Profile page with favourites | Shows the email only |
+Everything in this document is built, on the `test` branch. Before it works against your project,
+run `supabase/schema.sql` once in the Supabase SQL Editor.
 
 ## Open questions
 
